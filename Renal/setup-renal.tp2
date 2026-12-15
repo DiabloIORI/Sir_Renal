@@ -52,6 +52,9 @@ LANGUAGE ~Castellano (Clan REO)~ ~spanish~
 LANGUAGE ~English (by Lollorian)~ ~english~
 		 ~renal/languages/english/setup.tra~
 		 
+LANGUAGE ~Simplified Chinese~ ~schinese~
+			 ~renal/languages/schinese/setup.tra~
+
 LANGUAGE ~Italian (by Ilot)~ ~italian~
 		 ~renal/languages/italian/setup.tra~
 
